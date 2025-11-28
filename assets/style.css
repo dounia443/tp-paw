@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 10px;
+}
+
+/* Navbar */
+nav {
+    background: #333;
+    color: white;
+    padding: 12px;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: center;
+}
+
+/* Form */
+form input, form button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+/* Desktop layout */
+@media (min-width: 768px) {
+    body {
+        margin: 40px;
+    }
+
+    form input {
+        width: 50%;
+    }
+}
